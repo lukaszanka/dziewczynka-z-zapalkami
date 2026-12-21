@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Crown, Music, RotateCcw, Volume2, X } from 'lucide-react';
 import { gameAudio } from '../../services/audio';
 import { AudioSettings } from '../../types/game';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface SettingsModalProps {
   audio: AudioSettings;
@@ -87,6 +88,8 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
             </div>
             Postęp zapisuje się automatycznie w pamięci przeglądarki.
           </div>
+
+          <PWAInstallButton />
 
           {!confirmReset ? (
             <button
